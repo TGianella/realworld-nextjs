@@ -8,10 +8,10 @@
 }
 
 .navGroup {
-    margin-inline-start: auto;
     display: flex;
-    align-items: center;
     gap: .5em;
+    align-items: center;
+    margin-inline-start: auto;
 
     & > a {
         color: rgb(0 0 0 / 30%);
