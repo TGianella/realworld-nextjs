@@ -1,18 +1,15 @@
 import Link from "next/link";
-import { titilliumWeb } from "@/app/ui/fonts";
-import clsx from "clsx";
 
-import styles from "@/app/ui/navbar.module.css";
+import styles from "@/app/ui/navbar/navbar.module.css";
+import { Logo } from "@/app/ui/logo/logo";
 
 export const Navbar = () => {
   return (
     <header className={styles.header}>
       <nav className={styles.nav}>
-        <Link className={clsx(titilliumWeb.className, styles.logo)} href="/">
-          conduit
-        </Link>
+        <Logo />
         <div className={styles.navGroup}>
-          <Link href="/">Home</Link>
+          <Link href="/public">Home</Link>
           <Link href="/login">Sign in</Link>
           <Link href="/register">Sign up</Link>
         </div>

@@ -1,0 +1,8 @@
+.footer {
+    padding: 1em calc(1em + 15px);
+    background-color: #f0f0f0;
+    font-size: 0.8em;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}

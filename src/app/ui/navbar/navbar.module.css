@@ -7,19 +7,13 @@
     align-items: center;
 }
 
-.logo {
-    color: var(--primary);
-    margin-inline-end: auto;
-    font-weight: 700;
-    font-size: 1.5em;
-}
-
 .navGroup {
+    margin-inline-start: auto;
     display: flex;
     align-items: center;
     gap: .5em;
 
     & > a {
-        color: rgba(0, 0, 0, 0.3);
+        color: rgb(0 0 0 / 30%);
     }
 }
