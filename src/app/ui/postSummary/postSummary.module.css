@@ -1,0 +1,20 @@
+.postSummary {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    padding: 1.5rem;
+    border-block-start: 1px solid rgb(0 0 0 / 10%);
+}
+
+.postSummaryRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.readMore {
+    max-width: 30%;
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: #bbb;
+}

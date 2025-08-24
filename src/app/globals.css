@@ -2,6 +2,15 @@
   --background: #fff;
   --foreground: #171717;
     --primary: #5CB85C;
+    --secondary: rgb(0 0 0 / 30%);
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+            'FILL' 1,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 20
 }
 
 html,

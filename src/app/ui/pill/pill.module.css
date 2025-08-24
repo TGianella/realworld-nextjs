@@ -1,0 +1,16 @@
+.pill {
+    width: fit-content;
+    padding: 0.1em 0.6em;
+    border-radius: 1000px;
+
+    font-size: 0.8rem;
+    color: white;
+
+    background-color: #818a91;
+}
+
+.isGhost {
+    border: 1px solid var(--secondary);
+    color: var(--secondary);
+    background-color: unset;
+}
