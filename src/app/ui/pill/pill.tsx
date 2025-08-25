@@ -9,8 +9,8 @@ export const Pill = ({
   ghost?: boolean;
 }>) => {
   return (
-    <div className={clsx(styles.pill, { [styles.isGhost]: ghost })}>
+    <span className={clsx(styles.pill, { [styles.isGhost]: ghost })}>
       {children}
-    </div>
+    </span>
   );
 };

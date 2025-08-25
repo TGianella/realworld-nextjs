@@ -5,30 +5,42 @@ import { PostTags } from "@/app/ui/postTags/postTags";
 
 import styles from "@/app/ui/postSummary/postSummary.module.css";
 
-type Post = {
-  author: string;
-  date: string;
+export type Post = {
+  author: {
+    username: string;
+  };
+  createdAt: string;
   title: string;
-  subtitle: string;
-  tags: string[];
+  description: string;
+  tagList: string[];
   slug: string;
 };
 
 export const PostSummary = ({ post }: { post: Post }) => {
-  const { author, date, title, subtitle, slug, tags } = post;
+  const { author, createdAt, title, description, slug, tagList } = post;
+  const date = new Date(createdAt);
+
+  console.log("### postSummary.tsx:20 - PostSummary -", { post, tagList });
 
   return (
     <article className={styles.postSummary}>
       <div className={styles.postSummaryRow}>
-        <PostMetadata authorName={author} date={date} />
+        <PostMetadata
+          authorName={author.username}
+          date={date.toLocaleDateString("en-US", {
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+          })}
+        />
         <LikeButton>10</LikeButton>
       </div>
-      <PostTitle title={title} subtitle={subtitle} slug={slug} />
+      <PostTitle title={title} subtitle={description} slug={slug} />
       <div className={styles.postSummaryRow}>
         <a className={styles.readMore} href={`/article/${slug}`}>
           Read more...
         </a>
-        <PostTags tags={tags} />
+        <PostTags tags={tagList} />
       </div>
     </article>
   );
