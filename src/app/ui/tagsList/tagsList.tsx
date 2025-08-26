@@ -8,7 +8,7 @@ export const TagsList = async () => {
   return (
     <div className={styles.tagsList}>
       <p>Popular tags</p>
-      {tags.map((tag) => (
+      {tags.map((tag: string) => (
         <Pill key={tag}>{tag}</Pill>
       ))}
     </div>

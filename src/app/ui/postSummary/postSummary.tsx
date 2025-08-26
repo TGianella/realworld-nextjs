@@ -14,10 +14,19 @@ export type Post = {
   description: string;
   tagList: string[];
   slug: string;
+  favoritesCount: number;
 };
 
 export const PostSummary = ({ post }: { post: Post }) => {
-  const { author, createdAt, title, description, slug, tagList } = post;
+  const {
+    author,
+    createdAt,
+    title,
+    description,
+    slug,
+    tagList,
+    favoritesCount,
+  } = post;
   const date = new Date(createdAt);
 
   console.log("### postSummary.tsx:20 - PostSummary -", { post, tagList });
@@ -33,7 +42,7 @@ export const PostSummary = ({ post }: { post: Post }) => {
             day: "numeric",
           })}
         />
-        <LikeButton>10</LikeButton>
+        <LikeButton>{favoritesCount}</LikeButton>
       </div>
       <PostTitle title={title} subtitle={description} slug={slug} />
       <div className={styles.postSummaryRow}>

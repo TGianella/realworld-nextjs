@@ -7,8 +7,10 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <Hero />
-      <PostsList />
-      <TagsList />
+      <main className={styles.homePage}>
+        <PostsList />
+        <TagsList />
+      </main>
     </div>
   );
 }

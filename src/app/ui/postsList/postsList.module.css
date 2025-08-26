@@ -1,4 +1,9 @@
 .postsList {
     display: flex;
+    flex: 0 0 75%;
     flex-direction: column;
+
+    max-width: 75%;
+
+    list-style: none;
 }
